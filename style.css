@@ -1,0 +1,398 @@
+body {
+  font-family: "Jost", sans-serif;
+  background: #f5f0eb;
+  color: #6b0d0d;
+  min-height: 100vh;
+}
+
+nav {
+  display: flex;
+  padding: 1rem;
+  gap: 1rem;
+}
+
+.logo {
+  width: 48px;
+  height: 50px;
+  border-radius: 50%;
+  background: #5c1f2e;
+  color: #f5ece5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 1.5rem;
+  font-weight: 600;
+  text-decoration: none;
+  flex-shrink: 0;
+  margin-right: 2rem;
+}
+
+nav ul {
+  display: flex;
+  gap: 5rem;
+  list-style: none;
+  flex: 1;
+  justify-content: center;
+}
+
+nav ul a {
+  font-size: 0.72rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #6b0d0d;
+  text-decoration: none;
+  font-weight: 400;
+  opacity: 0.7;
+  transition: opacity 0.2s;
+}
+
+nav ul a:hover {
+  opacity: 1;
+}
+
+main {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  padding: 1.5rem;
+  align-items: start;
+}
+@media (min-width: 768px) {
+  main {
+    grid-template-columns: 1fr 1fr;
+    gap: 0.5rem 4rem;
+    padding: 3rem 6rem 5rem;
+  }
+}
+
+h1 {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 2.5rem;
+  font-weight: 600;
+  line-height: 1.25;
+  color: #5c1f2e;
+  grid-column: 1;
+  grid-row: 1;
+}
+@media (min-width: 768px) {
+  h1 {
+    font-size: 5rem;
+  }
+}
+
+h2 {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 2rem;
+  font-weight: 400;
+  color: #4a3535;
+  grid-column: 1;
+  grid-row: 2;
+}
+
+p {
+  font-size: 1rem;
+  line-height: 1.85;
+  color: #4a3535;
+  font-weight: 300;
+  grid-column: 1;
+}
+
+.knap {
+  display: inline-block;
+  background: #5c1f2e;
+  color: #f5ece5;
+  padding: 0.85rem 2.2rem;
+  border-radius: 30px;
+  font-size: 0.68rem;
+  letter-spacing: 0.5em;
+  text-transform: uppercase;
+  text-decoration: none;
+  font-family: "Jost", sans-serif;
+  margin-top: 2rem;
+  grid-column: 1;
+  transition: background 0.2s;
+}
+
+.knap:hover {
+  transform: scale(1.05);
+  background: #7a2a3f;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+img {
+  grid-column: 2;
+  grid-row: 1 / 6;
+  width: 100%;
+  max-width: 580px;
+  height: auto;
+  object-fit: cover;
+  border-radius: 15px;
+  transition: 0.3s ease;
+}
+
+img:hover {
+  transform: scale(1.05);
+}
+body.dark {
+  background: #121212;
+  color: white;
+}
+/* tema 2 */
+.tema2 {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* toppen */
+body.dark nav {
+  background: #571b1b;
+}
+
+/* links */
+body.dark a {
+  color: white;
+}
+
+/* tekst */
+body.dark h1,
+body.dark h2,
+body.dark p {
+  color: white;
+}
+
+/*projekter*/
+a {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-weight: 300;
+  font-size: inherit;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--text);
+  text-decoration: none;
+  color: #7a2a3f;
+}
+
+a:hover {
+  transform: scale(1.05);
+  background: #7a2a3f;
+  box-shadow: 0 8px 20px rgba(221, 206, 206, 0.2);
+}
+
+.tema-knap {
+  display: block;
+  background-color: #6b0d0d;
+  color: #f5ece5;
+  text-decoration: none;
+  text-align: center;
+  padding: 30px;
+  margin: 50px auto;
+  width: 60%;
+  border-radius: 10px;
+  font-size: 25px;
+  letter-spacing: 2px;
+}
+
+/*tema 1*/
+
+.tema-side {
+  padding: 3rem 3rem;
+}
+
+.tema-titel {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 4rem;
+  font-weight: 400;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: #5c1f2e;
+  text-align: center;
+  margin-bottom: 4rem;
+  grid-column: unset;
+  grid-row: unset;
+}
+
+.tema-sektion {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.tema-sektion h2 {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 1.8rem;
+  font-weight: 400;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: #2a1a1a;
+  margin-bottom: 0.5rem;
+  grid-column: unset;
+  grid-row: unset;
+}
+
+.tema-sektion p {
+  font-size: 1rem;
+  line-height: 1.85;
+  color: #4a3535;
+  font-weight: 300;
+  margin-top: 0.5rem;
+}
+
+.sektion-billeder {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.sektion-billeder img {
+  height: 200px;
+  width: auto;
+  object-fit: contain;
+  border-radius: 8px;
+  grid-column: unset;
+  grid-row: unset;
+}
+
+/*Tema 3*/
+.tema-side {
+  display: block;
+  padding: 3rem 6rem;
+}
+
+.tema-titel {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 4rem;
+  font-weight: 400;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: #5c1f2e;
+  margin-bottom: 2rem;
+  grid-column: unset;
+  grid-row: unset;
+}
+
+.tema-intro {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 1rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  line-height: 1.9;
+  color: #2a1a1a;
+  max-width: 700px;
+  margin-bottom: 4rem;
+  grid-column: unset;
+  grid-row: unset;
+}
+
+.tema3-layout {
+  display: flex;
+  align-items: flex-start;
+  gap: 4rem;
+}
+
+.tema3-knapper {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding-top: 3rem;
+  flex-shrink: 0;
+}
+
+.t2-knap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 220px;
+  padding: 1.2rem 2rem;
+  background: #5c1f2e;
+  color: #f5f0eb;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 0.85rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: background 0.2s;
+}
+
+.t2-knap:hover {
+  background: #4a1020;
+}
+
+.tema3-billede {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 2rem;
+  flex: 1;
+}
+
+.tema3-billede img {
+  width: 100%;
+  max-width: 560px;
+  height: auto;
+  border-radius: 4px;
+  grid-column: unset;
+  grid-row: unset;
+}
+
+.t2-knap-under {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.2rem 3rem;
+  background: #5c1f2e;
+  color: #f5f0eb;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 0.85rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  text-decoration: none;
+  border-radius: 30px;
+  transition: background 0.2s;
+}
+
+.t2-knap-under:hover {
+  background: #4a1020;
+}
+/*tema 5*/
+.tema5-titel {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 4.5rem;
+  font-weight: 400;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #5c1f2e;
+  line-height: 1.1;
+  margin-bottom: 1.5rem;
+  grid-column: unset;
+  grid-row: unset;
+}
+
+.tema5-bund {
+  display: flex;
+  align-items: center;
+  gap: 4rem;
+  margin-top: 3rem;
+}
+
+.tema5-knapper {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.tema5-billede img {
+  width: 320px;
+  height: auto;
+  border-radius: 4px;
+  grid-column: unset;
+  grid-row: unset;
+}
